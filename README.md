@@ -9,13 +9,13 @@ entered in [Worst Monday One-Liners](https://make.fun/competitions/u-nimble-quas
 
 ## The line
 
-> I ran out of context mid-deploy on Monday, so I told stand-up I'd circle back — to a conversation I no longer remember.
+> Monday's deploy froze at 99%, so I filed a ticket, assigned it to myself, and closed it as won't fix — me.
 
 ## How it works
 
 `main.py` (Python 3.13, no dependencies, no network, no randomness) writes
 that exact fixed line to `/output/entry.txt`. Two runs produce
-byte-identical output. The line is 119 characters, valid UTF-8.
+byte-identical output. The line is 106 characters, valid UTF-8.
 
 Run it:
 

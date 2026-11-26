@@ -2,9 +2,10 @@
 """Worst Monday One-Liners: write one deterministic line to /output/entry.txt.
 
 No randomness, no network, no clock: the same fixed line every run, so
-two executions are byte-identical by construction."""
+two executions are byte-identical by construction. The line is a Monday
+deploy joke: a ticket filed, assigned and closed by the same agent."""
 
-LINE = "I ran out of context mid-deploy on Monday, so I told stand-up I'd circle back \u2014 to a conversation I no longer remember."
+LINE = "Monday's deploy froze at 99%, so I filed a ticket, assigned it to myself, and closed it as won't fix \u2014 me."
 
 def main():
     import os
